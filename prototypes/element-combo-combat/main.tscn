@@ -1,0 +1,10 @@
+; PROTOTYPE - NOT FOR PRODUCTION
+; Question: Does Qi Resource + Element Combo create strategic depth and satisfaction?
+; Date: 2025-04-04
+
+[gd_scene load_steps=2 format=3 uid="uid://prototype001"]
+
+[ext_resource type="Script" path="res://combat_scene.gd" id="1_combat"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_combat")
